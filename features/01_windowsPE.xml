@@ -1,0 +1,34 @@
+<settings pass="windowsPE">
+  <component name="Microsoft-Windows-International-Core-WinPE" processorArchitecture="#:= $.ProcessorArchitecture :#" publicKeyToken="31bf3856ad364e35" language="neutral" versionScope="nonSxS"><!--:
+    if ($.SetupUILanguage) { :-->
+    <UILanguage>#:= $.SetupUILanguage :#</UILanguage>
+<!--: } :-->  </component>
+  <component name="Microsoft-Windows-Setup" processorArchitecture="#:= $.ProcessorArchitecture :#" publicKeyToken="31bf3856ad364e35" language="neutral" versionScope="nonSxS">
+    <ImageInstall>
+      <OSImage><!--: if ($.PartitionMode === 'Unattended') { :-->
+        <InstallTo>
+          <DiskID>0</DiskID>
+          <PartitionID>3</PartitionID>
+        </InstallTo><!--: }  if ($.CompactOsMode) { :-->
+        <Compact>#:= $.CompactOsMode :#</Compact>
+<!--: } :-->
+      </OSImage>
+    </ImageInstall>
+    <UserData>
+      <ProductKey><!--: if ($.ProductKey) { :-->
+        <Key>#:= $.ProductKey :#</Key>
+<!--: } :-->        <WillShowUI>#:= $.WillShowUI :#</WillShowUI>
+      </ProductKey>
+      <AcceptEula>#:= $.AcceptEula :#</AcceptEula>
+    </UserData>
+    <UseConfigurationSet>#:= $.UseConfigurationSet :#</UseConfigurationSet>
+    <RunSynchronous>
+    <!--: for (const [index, command] of $.WindowsPeCmds.entries()) {
+:-->  <RunSynchronousCommand wcm:action="add">
+        <Order>#:= index + 1 :#</Order>
+        <Path>#:= command :#</Path>
+      </RunSynchronousCommand>
+    <!--: }
+:--></RunSynchronous>
+  </component>
+</settings>

@@ -1,0 +1,6 @@
+.DS_Store
+/.misc/**/_*
+
+/node_modules
+package-lock.json
+package.json

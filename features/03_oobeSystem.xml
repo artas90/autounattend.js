@@ -1,0 +1,48 @@
+<settings pass="oobeSystem">
+  <component name="Microsoft-Windows-International-Core" processorArchitecture="#:= $.ProcessorArchitecture :#" publicKeyToken="31bf3856ad364e35" language="neutral" versionScope="nonSxS"><!--:
+    if ($.InputLocale) { :-->
+    <InputLocale>#:= $.InputLocale :#</InputLocale><!--:
+    } if ($.UILanguage) { :-->
+    <SystemLocale>#:= $.UILanguage :#</SystemLocale>
+    <UILanguage>#:= $.UILanguage :#</UILanguage>
+    <UserLocale>#:= $.UILanguage :#</UserLocale><!--:
+    }:-->
+  </component>
+  <component name="Microsoft-Windows-Shell-Setup" processorArchitecture="#:= $.ProcessorArchitecture :#" publicKeyToken="31bf3856ad364e35" language="neutral" versionScope="nonSxS">
+    <UserAccounts>
+      <LocalAccounts>
+        <LocalAccount wcm:action="add">
+          <Name>#:= $.Username :#</Name>
+          <DisplayName>#:= $.DisplayName :#</DisplayName>
+          <Group>Administrators</Group>
+          <Password>
+            <Value>#:= $.Password :#</Value>
+            <PlainText>true</PlainText>
+          </Password>
+        </LocalAccount>
+      </LocalAccounts>
+    </UserAccounts>
+    <AutoLogon>
+      <Username>#:= $.Username :#</Username>
+      <Enabled>#:= $.AutoLogonEnabled :#</Enabled>
+      <LogonCount>1</LogonCount>
+      <Password>
+        <Value>#:= $.Password :#</Value>
+        <PlainText>true</PlainText>
+      </Password>
+    </AutoLogon>
+    <OOBE>
+      <ProtectYourPC>#:= $.ProtectYourPC :#</ProtectYourPC>
+      <HideEULAPage>#:= $.HideEULAPage :#</HideEULAPage>
+      <HideWirelessSetupInOOBE>#:= $.HideWirelessSetupInOOBE :#</HideWirelessSetupInOOBE>
+      <HideOnlineAccountScreens>#:= $.HideOnlineAccountScreens :#</HideOnlineAccountScreens>
+    </OOBE>
+    <FirstLogonCommands><!--:
+      for (const [index, command] of $.FirstLogonCommands.entries()) { :-->
+      <SynchronousCommand wcm:action="add">
+        <Order>#:= index + 1 :#</Order>
+        <CommandLine>#:= command :#</CommandLine>
+      </SynchronousCommand>
+    <!--: } :--></FirstLogonCommands>
+  </component>
+</settings>

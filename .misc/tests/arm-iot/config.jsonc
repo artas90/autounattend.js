@@ -1,0 +1,179 @@
+{
+  "@GeneratorLink@": "@GeneratorLinkEmpty@",
+
+  // Language and Locale settings
+  "SetupUILanguage": "en-US",
+  "UILanguage": "en-US",
+  "InputLocale": ["English", "Ukrainian"],
+  "GeoId": "Ukraine",
+
+  // Architecture and bypass settings
+  "ProcessorArchitecture": "arm64",
+  "BypassRequirementsCheck": true,
+  "BypassNetworkCheck": true,
+
+  // Disk settings
+  "PartitionMode": "Unattended",
+  "PartitionLayout": "GPT",
+  "EspSize": 307,
+  "BootDrive": "S",
+  "RecoverySize": 1007,
+  "WindowsDrive": "W",
+  "RecoveryDrive": "R",
+
+  // Time zone
+  "TimeZone": "FLE Standard Time",
+
+  // Product key and installation settings
+  "GenericKey": "Windows IoT Enterprise LTSC 2021,2024",
+
+  // User account settings
+  "Username": "user",
+  "DisplayName": "user",
+  "Password": "user",
+  "AutoLogonEnabled": true,
+
+  // UI and system settings
+  "HideFiles": "Hidden",
+  "ClassicContextMenu": true,
+  "LaunchToThisPC": true,
+  "ShowEndTask": true,
+  "DisableWidgets": true,
+  "LeftTaskbar": true,
+  "HideTaskViewButton": true,
+  "ShowAllTrayIcons": true,
+  "DisableBingResults": true,
+
+  // System features
+  "DisableWindowsUpdate": true,
+  "DisableSmartScreen": true,
+  "EnableLongPaths": true,
+  "EnableRemoteDesktop": true,
+  "HardenSystemDriveAcl": true,
+  "AllowPowerShellScripts": true,
+  "DisableLastAccess": true,
+  "PreventAutomaticReboot": true,
+  "TurnOffSystemSounds": true,
+  "DisableAppSuggestions": true,
+  "PreventDeviceEncryption": true,
+  "HideEdgeFre": true,
+  "DisableEdgeStartupBoost": true,
+  "MakeEdgeUninstallable": true,
+  "DeleteWindowsOld": true,
+
+  // Desktop icons
+  "DesktopIcons": [
+    ["ControlPanel", 1],
+    ["Desktop", 1],
+    ["Documents", 1],
+    ["Downloads", 0],
+    ["Gallery", 1],
+    ["Home", 0],
+    ["Music", 1],
+    ["Network", 1],
+    ["Pictures", 1],
+    ["RecycleBin", 1],
+    ["ThisPC", 1],
+    ["UserFiles", 0],
+    ["Videos", 1]
+  ],
+
+  // Start folders
+  "FoldersOnStart": ["Downloads", "PersonalFolder"],
+
+  // Effects
+  "Effects": [
+    ["ControlAnimations", 0],
+    ["AnimateMinMax", 0],
+    ["TaskbarAnimations", 0],
+    ["DWMAeroPeekEnabled", 0],
+    ["MenuAnimation", 0],
+    ["TooltipAnimation", 0],
+    ["SelectionFade", 0],
+    ["DWMSaveThumbnailEnabled", 0],
+    ["CursorShadow", 0],
+    ["ListviewShadow", 0],
+    ["ThumbnailsOrIcon", 0],
+    ["ListviewAlphaSelect", 0],
+    ["DragFullWindows", 0],
+    ["ComboBoxAnimation", 0],
+    ["FontSmoothing", 0],
+    ["ListBoxSmoothScrolling", 0],
+    ["DropShadow", 0]
+  ],
+
+  // Remove packages
+  "Remove3DViewer": true,
+  "RemoveBingSearch": true,
+  "RemoveCalculator": false,
+  "RemoveCamera": true,
+  "RemoveClipchamp": true,
+  "RemoveClock": true,
+  "RemoveCopilot": true,
+  "RemoveCortana": true,
+  "RemoveDevHome": true,
+  "RemoveWindowsHello": true,
+  "RemoveFamily": true,
+  "RemoveFeedbackHub": true,
+  "RemoveGameAssist": true,
+  "RemoveGetHelp": true,
+  "RemoveHandwriting": true,
+  "RemoveInternetExplorer": true,
+  "RemoveMailCalendar": true,
+  "RemoveMaps": true,
+  "RemoveMathInputPanel": true,
+  "RemoveMediaFeatures": true,
+  "RemoveMixedReality": true,
+  "RemoveZuneVideo": true,
+  "RemoveNews": true,
+  "RemoveNotepad": true,
+  "RemoveOffice365": true,
+  "RemoveOneDrive": true,
+  "RemoveOneNote": true,
+  "RemoveOneSync": true,
+  "RemoveOpenSSHClient": false,
+  "RemoveOutlook": true,
+  "RemovePaint": false,
+  "RemovePaint3D": true,
+  "RemovePeople": true,
+  "RemovePhotos": false,
+  "RemovePowerAutomate": true,
+  "RemovePowerShell2": true,
+  "RemovePowerShellISE": true,
+  "RemoveQuickAssist": true,
+  "RemoveRecall": true,
+  "RemoveRdpClient": true,
+  "RemoveSkype": true,
+  "RemoveSnippingTool": true,
+  "RemoveSolitaire": true,
+  "RemoveSpeech": true,
+  "RemoveStepsRecorder": true,
+  "RemoveStickyNotes": true,
+  "RemoveTeams": true,
+  "RemoveGetStarted": true,
+  "RemoveToDo": true,
+  "RemoveVoiceRecorder": true,
+  "RemoveWallet": true,
+  "RemoveWeather": true,
+  "RemoveFaxAndScan": true,
+  "RemoveWindowsMediaPlayer": true,
+  "RemoveZuneMusic": true,
+  "RemoveWindowsTerminal": false,
+  "RemoveWordPad": true,
+  "RemoveXboxApps": true,
+  "RemoveYourPhone": true,
+
+  // Additional settings
+  "WillShowUI": "OnError",
+  "AcceptEula": true,
+  "UseConfigurationSet": false,
+  "ProtectYourPC": "AutomaticProtectionDisabled",
+  "HideEULAPage": true,
+  "HideWirelessSetupInOOBE": true,
+  "HideOnlineAccountScreens": false,
+  "ShowFileExtensions": false,
+
+  // Custom settings
+  "NoDriveAutoRun": false,
+  "StartHideRecommended": false
+}
